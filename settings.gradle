@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        // Xposed API 82 不在 Maven Central 上（实测 repo1 返回 404），官方仓库在 api.xposed.info
+        maven { url 'https://api.xposed.info/' }
+    }
+}
+
+rootProject.name = 'BiliCacheButton'
+include ':app'
