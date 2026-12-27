@@ -2,8 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
-        android:label="BiliCacheButton"
-        android:description="强制显示 B 站播放页缓存按钮 (LSPosed)"
+        android:label="@string/app_name"
+        android:description="@string/app_desc"
         android:hasCode="true" />
 
 </manifest>

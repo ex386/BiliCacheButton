@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BiliCacheButton</string>
+    <string name="app_desc">强制显示 B 站播放页缓存按钮 (LSPosed)</string>
+</resources>
