@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LSPosed 默认作用域：只有哔哩哔哩 -->
+    <string-array name="xposed_scope">
+        <item>tv.danmaku.bili</item>
+    </string-array>
+</resources>
